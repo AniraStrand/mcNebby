@@ -203,3 +203,4 @@
 [10:45:34] [Server thread/INFO]: anyaraine joined the game
 [10:46:23] [Server thread/INFO]: anyaraine lost connection: Disconnected
 [10:46:23] [Server thread/INFO]: anyaraine left the game
+[12:18:04] [Server thread/INFO]: /207.46.224.86:54337 lost connection: Internal Exception: io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(13) + length(1) exceeds writerIndex(13): PooledUnsafeDirectByteBuf(ridx: 13, widx: 13, cap: 13)
