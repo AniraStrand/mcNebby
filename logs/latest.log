@@ -204,3 +204,27 @@
 [10:46:23] [Server thread/INFO]: anyaraine lost connection: Disconnected
 [10:46:23] [Server thread/INFO]: anyaraine left the game
 [12:18:04] [Server thread/INFO]: /207.46.224.86:54337 lost connection: Internal Exception: io.netty.handler.codec.DecoderException: java.lang.IndexOutOfBoundsException: readerIndex(13) + length(1) exceeds writerIndex(13): PooledUnsafeDirectByteBuf(ridx: 13, widx: 13, cap: 13)
+[15:15:33] [User Authenticator #3/INFO]: UUID of player anyaraine is 7a257e21-48f4-4bbe-b939-bcac819685fc
+[15:15:33] [Server thread/INFO]: anyaraine[/45.151.241.243:62292] logged in with entity id 1552 at (212.69999998807907, 74.0, -164.57389321106626)
+[15:15:33] [Server thread/INFO]: anyaraine joined the game
+[15:15:37] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2018ms or 40 ticks behind
+[15:21:03] [Server thread/INFO]: anyaraine has made the advancement [Stone Age]
+[15:21:50] [Server thread/INFO]: anyaraine has made the advancement [Monster Hunter]
+[15:21:59] [Server thread/INFO]: anyaraine has made the advancement [Getting an Upgrade]
+[15:38:53] [Server thread/INFO]: anyaraine has made the advancement [Sweet Dreams]
+[15:41:03] [Server thread/INFO]: anyaraine has made the advancement [Ice Bucket Challenge]
+[15:43:54] [Server thread/INFO]: anyaraine lost connection: Disconnected
+[15:43:54] [Server thread/INFO]: anyaraine left the game
+[15:45:34] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[15:45:34] [Server thread/INFO]: exit<--[HERE]
+[15:45:38] [Server thread/INFO]: Stopping the server
+[15:45:38] [Server thread/INFO]: Stopping server
+[15:45:38] [Server thread/INFO]: Saving players
+[15:45:38] [Server thread/INFO]: Saving worlds
+[15:45:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:45:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:45:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:45:59] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:45:59] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:45:59] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:45:59] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
