@@ -1,0 +1,1312 @@
+{
+	"modPackVersion": "1.0.0",
+	"modPackName": "Nebby's Too Many Create Mods",
+	"file": {
+		"config/AmazingTrading/custom_rp.json": {
+			"Hash": "55752ddc59cf1ad412a32a9610fe63de20e8aa96",
+			"DownloadLink": null
+		},
+		"config/AmazingTrading/mapping.toml": {
+			"Hash": "54e7ba8d8ef70fe06eaacefdfc4c001a87e83537",
+			"DownloadLink": null
+		},
+		"config/alexscaves-client.toml": {
+			"Hash": "d830fed5c1ab63e92897e091fa93900af577ddee",
+			"DownloadLink": null
+		},
+		"config/alexscaves-general.toml": {
+			"Hash": "41bbf09bef87b9cafc7ad46eaac1f10efb2f9b93",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/abyssal_chasm.json": {
+			"Hash": "d896874a9846b83f5cb90024810395dcf286e580",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/candy_cavity.json": {
+			"Hash": "045cf36017defc58ed3f9492d3b64a45f0499b00",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/forlorn_hollows.json": {
+			"Hash": "b7b6643ef384cfd4c97361a45b4ca29ca7c1f848",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/magnetic_caves.json": {
+			"Hash": "07646fea7d50314af33fff29c66f1f1f11d30119",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/primordial_caves.json": {
+			"Hash": "cc4e5323cd767f17efbb6b8fcb4376ab6f144a06",
+			"DownloadLink": null
+		},
+		"config/alexscaves_biome_generation/toxic_caves.json": {
+			"Hash": "992d39ce2bbb19bee9815772406237fe9db9a027",
+			"DownloadLink": null
+		},
+		"config/almostunified/debug.json": {
+			"Hash": "e29a3345bd8460f8223db9f2f69e03af7f91d23a",
+			"DownloadLink": null
+		},
+		"config/almostunified/duplicates.json": {
+			"Hash": "b7ff2e8184317e57b8bf64b5a5e1b42d46f3d8a8",
+			"DownloadLink": null
+		},
+		"config/almostunified/startup.json": {
+			"Hash": "9b304acbcc64a55182bae4cbb8a09b15f4c42fe0",
+			"DownloadLink": null
+		},
+		"config/almostunified/unify.json": {
+			"Hash": "5d673a5303c188dd2b1ae12686089ee09f274d90",
+			"DownloadLink": null
+		},
+		"config/amazingtrading-common.toml": {
+			"Hash": "cff6221a1d1af83a338959a8923fbc009075bea1",
+			"DownloadLink": null
+		},
+		"config/appleskin-client.toml": {
+			"Hash": "01ddb88e420140c33e4cfc0c105edd6e40a5f2c7",
+			"DownloadLink": null
+		},
+		"config/armor_visibility.json": {
+			"Hash": "0fdd215e1c826353b364108a5756f19cfac3b9cb",
+			"DownloadLink": null
+		},
+		"config/citadel-common.toml": {
+			"Hash": "f3aad9442cc4ae95760ceb68f75d5735e9247f6a",
+			"DownloadLink": null
+		},
+		"config/concentration-client.toml": {
+			"Hash": "12a6698faa023ad035b350473e047b5dcb0ec1d4",
+			"DownloadLink": null
+		},
+		"config/configured-client.toml": {
+			"Hash": "c4b064426a9c637df9d373cd60839250caf1b2a2",
+			"DownloadLink": null
+		},
+		"config/copycats-client.toml": {
+			"Hash": "e113d0d36c8005058d3458f3127172958922f26c",
+			"DownloadLink": null
+		},
+		"config/copycats-common.toml": {
+			"Hash": "ae937ec10a37aa60cd5e5013ee23fd7957ea0548",
+			"DownloadLink": null
+		},
+		"config/create-client.toml": {
+			"Hash": "f55a1d66f1d37d8e495712c0a3dd1bd0ed9f885e",
+			"DownloadLink": null
+		},
+		"config/create-common.toml": {
+			"Hash": "41cda6916fe6ee82d14411d094f884862ef2b3de",
+			"DownloadLink": null
+		},
+		"config/create-guardian-beam-defense-common.toml": {
+			"Hash": "d61ef2f3f35586b53ebf92e0282ba3eead710aeb",
+			"DownloadLink": null
+		},
+		"config/create-stuff-additions.toml": {
+			"Hash": "d2b3a0c5a3517d1322df8cdbba27b929e5447c0f",
+			"DownloadLink": null
+		},
+		"config/create_basic_additions-common.toml": {
+			"Hash": "edfbb45a406bc172e84835d9264e6b4871eee0e9",
+			"DownloadLink": null
+		},
+		"config/create_central_kitchen-common-1.toml.bak": {
+			"Hash": "d596c341b91f9777c6b17b050c57a037cffd9275",
+			"DownloadLink": null
+		},
+		"config/create_central_kitchen-common.toml": {
+			"Hash": "47fa463a46d4246bf260f9ac49cd4916e167b567",
+			"DownloadLink": null
+		},
+		"config/create_connected-common.toml": {
+			"Hash": "80a062eb3af15e1cd7d2c3e1ca11e9afc7d63d5c",
+			"DownloadLink": null
+		},
+		"config/create_dd-client.toml": {
+			"Hash": "d3fb1e0f2bdc88bdeb939da72e94c421320d5399",
+			"DownloadLink": null
+		},
+		"config/create_jetpack-client.toml": {
+			"Hash": "10cd517fbfe0036c319fa286c34e0b8144f070c2",
+			"DownloadLink": null
+		},
+		"config/create_jetpack-common.toml": {
+			"Hash": "7c1cfcd4f46c0a6d5a4ee79efcbd7856b30160e2",
+			"DownloadLink": null
+		},
+		"config/create_mechanical_extruder-common.toml": {
+			"Hash": "2c48dccb69de04dd181215ca6b6875d08a294a39",
+			"DownloadLink": null
+		},
+		"config/create_mechanical_spawner-common.toml": {
+			"Hash": "1a6052723ed8d90e271b6f0353f84c997e7d4554",
+			"DownloadLink": null
+		},
+		"config/create_new_age-client.toml": {
+			"Hash": "496d11b4d81138333a0dc9bc8cf12689e5626eea",
+			"DownloadLink": null
+		},
+		"config/create_new_age-common.toml": {
+			"Hash": "3e98869f9de9718c610ca497cfb71e7684f9a875",
+			"DownloadLink": null
+		},
+		"config/create_questing.json": {
+			"Hash": "22fcd28f79e1adcde6f04b38295a83900b3d2ce9",
+			"DownloadLink": null
+		},
+		"config/create_unbreakable-config.toml": {
+			"Hash": "d4982d332993aedf99ab8a2c5de210e3375066a4",
+			"DownloadLink": null
+		},
+		"config/createaddition-common.toml": {
+			"Hash": "0d56e3d118eef998d420e0ee11d784442f3595a9",
+			"DownloadLink": null
+		},
+		"config/createarmsrace-common.toml": {
+			"Hash": "22d7eb0c38d0d759c218c8db6f4ac09a9cba6b20",
+			"DownloadLink": null
+		},
+		"config/createbigcannons-client.toml": {
+			"Hash": "b49a30f0fe072cb12743d48221f8e903f39a1a5d",
+			"DownloadLink": null
+		},
+		"config/createcafe-common.toml": {
+			"Hash": "2c2256f8fc9c1483591363a295b7817ee628ce09",
+			"DownloadLink": null
+		},
+		"config/createcasing-common.toml": {
+			"Hash": "6dcdd48ae6ce2d84a438906cf4e28bc9fb110f57",
+			"DownloadLink": null
+		},
+		"config/createcobblestone-common.toml": {
+			"Hash": "4850521475ed7a73d5d56fb53a1d15025d5857e6",
+			"DownloadLink": null
+		},
+		"config/createdieselgenerators-client.toml": {
+			"Hash": "d15713aa9fdb36f5c98b281ebbc05292b40f62d0",
+			"DownloadLink": null
+		},
+		"config/createdynlight-client.toml": {
+			"Hash": "5faaa7bc47fdf8cacfec6e96d58fb003b35fefa6",
+			"DownloadLink": null
+		},
+		"config/createenchantablemachinery-client.toml": {
+			"Hash": "1f3478ca9241ea53e656b7cacaf766f46f6e1c24",
+			"DownloadLink": null
+		},
+		"config/createendertransmission-server.toml": {
+			"Hash": "7cd84866096d0416c46cbe77df3db028648534ef",
+			"DownloadLink": null
+		},
+		"config/creategoggles-client.toml": {
+			"Hash": "ee8505ffb68f3e05dd12d032243616d0c02281f7",
+			"DownloadLink": null
+		},
+		"config/creategoggles-common.toml": {
+			"Hash": "27437ae2cd229de559d8da3134d2cfe7b6a1f679",
+			"DownloadLink": null
+		},
+		"config/createoreexcavation-common.toml": {
+			"Hash": "34bbeb20bd0b3c2fff47b5d8a63d42ece37ee3d5",
+			"DownloadLink": null
+		},
+		"config/createsifter-client.toml": {
+			"Hash": "7ac6bb605e10eee9a309d16d17ac148fee47bcab",
+			"DownloadLink": null
+		},
+		"config/createsifter-common.toml": {
+			"Hash": "851fe9adf641be197163273c314d59f0b1558d33",
+			"DownloadLink": null
+		},
+		"config/createtweakedcontrollers-client.toml": {
+			"Hash": "195fc357fc9cf70ff455e23d6acf7517e1916b04",
+			"DownloadLink": null
+		},
+		"config/curios-client.toml": {
+			"Hash": "3034250c05362494c9f366e5cca449dcea88885d",
+			"DownloadLink": null
+		},
+		"config/curios-common.toml": {
+			"Hash": "71b3af0db517d1651174a40732633899cbabc927",
+			"DownloadLink": null
+		},
+		"config/embeddium-fingerprint.json": {
+			"Hash": "658cbdd5cccb7c49c4ddd41c7645477dcb5556d0",
+			"DownloadLink": null
+		},
+		"config/embeddium-mixins.properties": {
+			"Hash": "a729ee50d18cf2204ff9fc33bc21641d55185c88",
+			"DownloadLink": null
+		},
+		"config/embeddium-options.json": {
+			"Hash": "c46718c2b687959e2f8f7c46ba64eb2b7413a80d",
+			"DownloadLink": null
+		},
+		"config/estrogen-client.toml": {
+			"Hash": "283e6767f39075a1275ace815688073330fb8cb0",
+			"DownloadLink": null
+		},
+		"config/estrogen-common.toml": {
+			"Hash": "6920ba1be043b5c3d8cfb7bf5847f2dbf953fffc",
+			"DownloadLink": null
+		},
+		"config/estrogen-server.toml": {
+			"Hash": "2dc8a6c42ff53e2ee55dea7cba91147a6988dd02",
+			"DownloadLink": null
+		},
+		"config/everycomp-common.toml": {
+			"Hash": "33c86173bea695e57ad65726e38c38b0cb1b9e46",
+			"DownloadLink": null
+		},
+		"config/everycomp-entries.toml": {
+			"Hash": "d0d0765301cc05aac7b685821101d20d3df6c91f",
+			"DownloadLink": null
+		},
+		"config/everycomp-hazardous.properties": {
+			"Hash": "21935bf6e23d7b229454e8b04624235ef290e132",
+			"DownloadLink": null
+		},
+		"config/explorerscompass-client.toml": {
+			"Hash": "ffd01f3a181ce8b09418d66545e68c8f28a20e9e",
+			"DownloadLink": null
+		},
+		"config/explorerscompass-common.toml": {
+			"Hash": "4c58ac3f88741c0b48f2d12fa74910de78cde6b2",
+			"DownloadLink": null
+		},
+		"config/extendedgears-common.toml": {
+			"Hash": "3be4cacb94d8e453ea8d76180638c5ff6df11096",
+			"DownloadLink": null
+		},
+		"config/farmersdelight-client.toml": {
+			"Hash": "7109adf50788f4bf5797dd3809ad0dc923c8f023",
+			"DownloadLink": null
+		},
+		"config/farmersdelight-common.toml": {
+			"Hash": "66e1beb4f05953c76367f6a072be77ba98604e2c",
+			"DownloadLink": null
+		},
+		"config/ferritecore-mixin.toml": {
+			"Hash": "bada32b53873ce4121ffefb82ca804c94aef2e0b",
+			"DownloadLink": null
+		},
+		"config/flywheel-client.toml": {
+			"Hash": "2f2ab61806dd8d920b5154ba8d8094f2c0f6710d",
+			"DownloadLink": null
+		},
+		"config/fml.toml": {
+			"Hash": "480c691ae4a0b08d28a1a59b05544e8271038260",
+			"DownloadLink": null
+		},
+		"config/forge-client.toml": {
+			"Hash": "4f57b367c504c67ffe2c60c73b190b6d223c0ced",
+			"DownloadLink": null
+		},
+		"config/gravestone-client.toml": {
+			"Hash": "ddc101ce6f1f93f76645afb9cbe25f0469289130",
+			"DownloadLink": null
+		},
+		"config/immediatelyfast.json": {
+			"Hash": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1",
+			"DownloadLink": null
+		},
+		"config/immersive_aircraft.json": {
+			"Hash": "f6b43ab43e58f3cf8b35abbaba47a19ab9cd3dd0",
+			"DownloadLink": null
+		},
+		"config/jade/hide-blocks.json": {
+			"Hash": "8b3297cc5db5ed84dd48d2905fb21ee3063e0e25",
+			"DownloadLink": null
+		},
+		"config/jade/hide-entities.json": {
+			"Hash": "548656ff89ad489730a4b5fdf071a6e98fcd5033",
+			"DownloadLink": null
+		},
+		"config/jade/jade.json": {
+			"Hash": "2fb491dec13b7ad7d2f47f6b4a5a177efb31031c",
+			"DownloadLink": null
+		},
+		"config/jade/plugins.json": {
+			"Hash": "a2a6513b30df088a7a8d16a4bc890361d9e8dff6",
+			"DownloadLink": null
+		},
+		"config/jade/sort-order.json": {
+			"Hash": "e5f6dcab6d85f958288c38422b65ca346e10e830",
+			"DownloadLink": null
+		},
+		"config/jei/blacklist.cfg": {
+			"Hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+			"DownloadLink": null
+		},
+		"config/jei/ingredient-list-mod-sort-order.ini": {
+			"Hash": "5f91967aecc770359f2d36c895fe86ec2237cf70",
+			"DownloadLink": null
+		},
+		"config/jei/ingredient-list-type-sort-order.ini": {
+			"Hash": "3fbc4e4c59223660393f3eece3b6e240b96dff0b",
+			"DownloadLink": null
+		},
+		"config/jei/jei-client.ini": {
+			"Hash": "984de2f677016ffe7019b4233492dbb1afd4dcb6",
+			"DownloadLink": null
+		},
+		"config/jei/jei-colors.ini": {
+			"Hash": "a9467c371d970f3bb88284e5878460e052589fc1",
+			"DownloadLink": null
+		},
+		"config/jei/jei-debug.ini": {
+			"Hash": "f9bc860103810eed50e7e116dd960c2cb961f55e",
+			"DownloadLink": null
+		},
+		"config/jei/jei-mod-id-format.ini": {
+			"Hash": "463229eb371eb1ddedf018aca6199c85267b41f2",
+			"DownloadLink": null
+		},
+		"config/jei/recipe-category-sort-order.ini": {
+			"Hash": "94b698ceef6149fa2a0b121cccd349a7e8be8915",
+			"DownloadLink": null
+		},
+		"config/jei/world/local/New_World/bookmarks.ini": {
+			"Hash": "45504ab0d515171854a5fc47e337560d2e1b44f7",
+			"DownloadLink": null
+		},
+		"config/jei/world/local/testrogen_world/bookmarks.ini": {
+			"Hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+			"DownloadLink": null
+		},
+		"config/lithium.properties": {
+			"Hash": "65b5df6be2f19763b33dd8b1a1ac5323c6e5f2fb",
+			"DownloadLink": null
+		},
+		"config/lmft.json": {
+			"Hash": "2e80e8d24b405381d6ae8d32f51c04d88fec5cc2",
+			"DownloadLink": null
+		},
+		"config/modernfix-common.toml": {
+			"Hash": "046452d3af87f5c1fd5de5650e3d1b73c930fd92",
+			"DownloadLink": null
+		},
+		"config/modernfix-mixins.properties": {
+			"Hash": "cd9c62120275c7d4bdc051baa503ff56895d6667",
+			"DownloadLink": null
+		},
+		"config/molten_metals-common.toml": {
+			"Hash": "f4dd64dee9d6b56453062cdf05f9d81ee0571893",
+			"DownloadLink": null
+		},
+		"config/molten_vents-common.toml": {
+			"Hash": "897e1562018e7a49def1e91344c41903fa63d0f3",
+			"DownloadLink": null
+		},
+		"config/molten_vents_custom_blocks.json": {
+			"Hash": "71b10600e7924c531d68688ff4f618b18695ada8",
+			"DownloadLink": null
+		},
+		"config/moonlight-client.toml": {
+			"Hash": "0a3badd7a72967ed7497f72dbe9a3d5c3afcb718",
+			"DownloadLink": null
+		},
+		"config/moonlight-common.toml": {
+			"Hash": "60939168401b444d249a1351719805980a077ee2",
+			"DownloadLink": null
+		},
+		"config/naturescompass-client.toml": {
+			"Hash": "9572a3ae9de126cf0eceb382cf3ceb11c0cbc6e4",
+			"DownloadLink": null
+		},
+		"config/naturescompass-common.toml": {
+			"Hash": "095abcfd7de9e2ce5dc7b3288a91cf5e1cd91e8d",
+			"DownloadLink": null
+		},
+		"config/necronomicon.json5": {
+			"Hash": "d008a338ce5fff7b6157c5a3611debb896634dd0",
+			"DownloadLink": null
+		},
+		"config/newagealexscaves.toml": {
+			"Hash": "a50f74163caefdd937a233d15952206a405a56fe",
+			"DownloadLink": null
+		},
+		"config/pridemoths-common.toml": {
+			"Hash": "6ea74b19d39a8f65fe55f2b487e4dcb068535ed5",
+			"DownloadLink": null
+		},
+		"config/quark-common.toml": {
+			"Hash": "93e3e01f84e2a3e80054d4423247f330e6688858",
+			"DownloadLink": null
+		},
+		"config/railways-client.toml": {
+			"Hash": "a533a200f9f51bffe16a127a8972ee9bd52946bc",
+			"DownloadLink": null
+		},
+		"config/railways-common.toml": {
+			"Hash": "84c59bd1047708357987030f4b89caf0bb5dc030",
+			"DownloadLink": null
+		},
+		"config/regions_unexplored/ru-common.toml": {
+			"Hash": "77bfa17d9872a0d16b5cb85975d8c9d1e9e6d494",
+			"DownloadLink": null
+		},
+		"config/regions_unexplored/ru-primary-region.toml": {
+			"Hash": "7f23dcba4faee66945789fb9f20d44aa37d174ef",
+			"DownloadLink": null
+		},
+		"config/regions_unexplored/ru-secondary-region.toml": {
+			"Hash": "a3e35b2bf3fd8a4c6e726b615721b44e077a3d85",
+			"DownloadLink": null
+		},
+		"config/sidebar_buttons.json": {
+			"Hash": "3268d4e9fbe1ea03a2567ce16863d5f326d90a0f",
+			"DownloadLink": null
+		},
+		"config/sliceanddice-client.toml": {
+			"Hash": "cbd94aa431569f1d11c03b6b1749f717a544e43a",
+			"DownloadLink": null
+		},
+		"config/sliceanddice-common.toml": {
+			"Hash": "f7f928905f54e531013470084ec5ad5e321eabac",
+			"DownloadLink": null
+		},
+		"config/sophisticatedbackpacks-common.toml": {
+			"Hash": "300cb0348cbb41fb48bab6849802495881fc9b93",
+			"DownloadLink": null
+		},
+		"config/sophisticatedcore-client.toml": {
+			"Hash": "f6f59485a1bf80c76da0a53d3be2bd9c4ee79e61",
+			"DownloadLink": null
+		},
+		"config/sophisticatedcore-common.toml": {
+			"Hash": "2446336e55811c0163df379f3de58c417c55a93a",
+			"DownloadLink": null
+		},
+		"config/tacz-client.toml": {
+			"Hash": "332f47c4c1ee0b8a3d7ede1fff11da9923b7dd1d",
+			"DownloadLink": null
+		},
+		"config/tacz-common.toml": {
+			"Hash": "ae0f7382cb610f60d8b7ea3e487d514491a8ec3e",
+			"DownloadLink": null
+		},
+		"config/terrablender.toml": {
+			"Hash": "9170b19e75cded7b1d6229f44f1abb43a256d863",
+			"DownloadLink": null
+		},
+		"config/toms_storage-common.toml": {
+			"Hash": "5a049c03ee3b4126efb9937c0f86c8e74baed8f0",
+			"DownloadLink": null
+		},
+		"config/vintageimprovements-client.toml": {
+			"Hash": "f84116393c86c4d762885fa539d42f83a382c272",
+			"DownloadLink": null
+		},
+		"config/vintageimprovements-common.toml": {
+			"Hash": "49d23d63b7928af1285caa26be817e3d333a409a",
+			"DownloadLink": null
+		},
+		"config/xaerominimap-common.txt": {
+			"Hash": "9dfa008f15d138e34b337e8e67122ea0364b67c0",
+			"DownloadLink": null
+		},
+		"config/xaerominimap.txt": {
+			"Hash": "f38e64502b483b154aeec8ebb3fc3fbe2b688a0d",
+			"DownloadLink": null
+		},
+		"config/xaerominimap_entities.json": {
+			"Hash": "f53212e7f4a92618720786df4470715657238df3",
+			"DownloadLink": null
+		},
+		"config/xaeropatreon.txt": {
+			"Hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+			"DownloadLink": null
+		},
+		"config/xaeroworldmap-common.txt": {
+			"Hash": "2654cb878cde3f8a7beaa75750a6ddd094cf8b97",
+			"DownloadLink": null
+		},
+		"config/xaeroworldmap.txt": {
+			"Hash": "f9f3473c03a6dd44911db71f46a9bc8598b01e0c",
+			"DownloadLink": null
+		},
+		"config/zeta-common.toml": {
+			"Hash": "b9ac591d24d1aa8749b068972c528de92193a5ce",
+			"DownloadLink": null
+		},
+		"mods/Butters-CreateQuarkRecipe-1.20.1.jar": {
+			"Hash": "a7953ec8b8ab7172382edee739b09b2b25009887",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/GJs4Y70q/versions/rbdwhH7W/Butters-CreateQuarkRecipe-1.20.1.jar"
+			]
+		},
+		"mods/Create Sweets And Treats 1.1.1.jar": {
+			"Hash": "60ac3dc98958d11043f15a877b03094835149f25",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/FS7yzdnX/versions/jnXSgRQ8/Create%20Sweets%20And%20Treats%201.1.1.jar"
+			]
+		},
+		"mods/Create-DnDesire-1.20.1-0.1b.Release-Early-Dev.jar": {
+			"Hash": "65b674978790c422706755c115633355f0f38e8e",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/JmybsfWs/versions/GZxkqfDv/Create-DnDesire-1.20.1-0.1b.Release-Early-Dev.jar"
+			]
+		},
+		"mods/Create-Guardian-Beam-Defense-1.3.0b-1.20.1.jar": {
+			"Hash": "e872e1c2a5dd56051cde30f89b7fbc73bf707419",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/pwPEdvXO/versions/EhjxdFJ8/Create-Guardian-Beam-Defense-1.3.0b-1.20.1.jar"
+			]
+		},
+		"mods/CreateCasing-1.20.1-1.6.2-fix3.jar": {
+			"Hash": "a0873d3996d1e201bdb3a125bcf2bb6ad18bc9b1",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/hSSqdyU1/versions/FCvqB3ZH/CreateCasing-1.20.1-1.6.2-fix3.jar"
+			]
+		},
+		"mods/CreateCompression-1.20.1-1.8.1.jar": {
+			"Hash": "76aa3f7022ffa48961f18bf682fce77c8a2c22c7",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/bgEPzFnZ/versions/VUAvbDY8/CreateCompression-1.20.1-1.8.1.jar"
+			]
+		},
+		"mods/CreateFullyAutomated.jar": {
+			"Hash": "ae491011021ee3f5253bc39129bf3bf20cbc3aa9",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/8f6jkgAa/versions/uuH3uLoD/CreateFullyAutomated.jar"
+			]
+		},
+		"mods/CreateMoreAutomation-1.20.1-0.4.0.jar": {
+			"Hash": "6657c37389bfdf8c49030ffb2362873557b9db26",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/7iJ65LNI/versions/6ePQqR9Y/CreateMoreAutomation-1.20.1-0.4.0.jar"
+			]
+		},
+		"mods/CreateNumismatics-1.0.11+forge-mc1.20.1.jar": {
+			"Hash": "38ab52b75bbf6d112bc7f8f8993093b2aac666fc",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Jdbbtt0i/versions/b0Dgh7jg/CreateNumismatics-1.0.11%2Bforge-mc1.20.1.jar"
+			]
+		},
+		"mods/CreateTankDefenses v0.80.jar": {
+			"Hash": "1faaf93d247e642386a8fe9a665300a8fd387a45",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/21JTaupZ/versions/jdJCsldy/CreateTankDefenses%20v0.80.jar"
+			]
+		},
+		"mods/CreateUnbreakableTools-1.6+forge-1.20.1-build.7.jar": {
+			"Hash": "3766a0ab3dfd6b0b5e13130ed9648af1bb3bbbb7",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/bzzq7Auj/versions/lzFDMzOl/CreateUnbreakableTools-1.6%2Bforge-1.20.1-build.7.jar"
+			]
+		},
+		"mods/Crystal-Clear-2.1-Beta-forge.jar": {
+			"Hash": "90f0a118263a91661e58b2c56acccbbcf8afdc1c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/h7QgiH72/versions/sOYtDSLp/Crystal-Clear-2.1-Beta-forge.jar"
+			]
+		},
+		"mods/Estrogen-4.3.2+1.20.1-forge.jar": {
+			"Hash": "ddea573fe3e57f2fd24aa371ea167ef9b0bec8d3",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/HhIJW8n1/versions/kx1pkxTk/Estrogen-4.3.2%2B1.20.1-forge.jar"
+			]
+		},
+		"mods/ExplorersCompass-1.20.1-1.3.3-forge.jar": {
+			"Hash": "4c327f26a44ab8d80d73961ff12700d120c4610c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/RV1qfVQ8/versions/JS0ehUbr/ExplorersCompass-1.20.1-1.3.3-forge.jar"
+			]
+		},
+		"mods/FarmersDelight-1.20.1-1.2.7.jar": {
+			"Hash": "0e614a93c6520d7b4e6714ba110daa416f07c716",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/R2OftAxM/versions/NcRp00OO/FarmersDelight-1.20.1-1.2.7.jar"
+			]
+		},
+		"mods/Jade-1.20.1-Forge-11.12.3.jar": {
+			"Hash": "54de1eda95387ad10114e9a0f1bcd99a921ca6f9",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/nvQzSEkH/versions/SOuuRR07/Jade-1.20.1-Forge-11.12.3.jar"
+			]
+		},
+		"mods/NaturesCompass-1.20.1-1.11.2-forge.jar": {
+			"Hash": "31ae930cdbb34e8e05e1954cfb2fee3a3813e850",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/fPetb5Kh/versions/Og40jCNX/NaturesCompass-1.20.1-1.11.2-forge.jar"
+			]
+		},
+		"mods/Necronomicon-Forge-1.6.0+1.20.1.jar": {
+			"Hash": "2ad4ffa0fb087e4467c6f7496d456fc1ac949ebf",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/P1Kv5EAO/versions/AomMq7HP/Necronomicon-Forge-1.6.0%2B1.20.1.jar"
+			]
+		},
+		"mods/Quark-4.0-460.jar": {
+			"Hash": "3aef3c60a7f77e17c630df05cbb9da72d274b683",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/qnQsVE2z/versions/vIWYw2yn/Quark-4.0-460.jar"
+			]
+		},
+		"mods/RegionsUnexploredForge-0.5.6+1.20.1.jar": {
+			"Hash": "990b4b9492a8fd7cd150598e3e02a466efa913fb",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Tkikq67H/versions/XTrgsfIB/RegionsUnexploredForge-0.5.6%2B1.20.1.jar"
+			]
+		},
+		"mods/Steam_Rails-1.6.7+forge-mc1.20.1.jar": {
+			"Hash": "7449e9cbaae6a23a31127a3cf0886899c28639dc",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/ZzjhlDgM/versions/pklcGSDf/Steam_Rails-1.6.7%2Bforge-mc1.20.1.jar"
+			]
+		},
+		"mods/TerraBlender-forge-1.20.1-3.0.1.7.jar": {
+			"Hash": "18bb3f31d3188f8d5d96e80061615e260be2d44d",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/kkmrDlKT/versions/HI0iCUpi/TerraBlender-forge-1.20.1-3.0.1.7.jar"
+			]
+		},
+		"mods/Zeta-1.0-24.jar": {
+			"Hash": "e261d5550bb66cd6802597b1b33462470e3b8dae",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/MVARlG2f/versions/MRyLCiek/Zeta-1.0-24.jar"
+			]
+		},
+		"mods/alexscaves-2.0.2.jar": {
+			"Hash": "a1e5c7b7c7eadda4c8e954acbcbaf75a7b500d53",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/U6GY0xp0/versions/lC8HHXOF/alexscaves-2.0.2.jar"
+			]
+		},
+		"mods/almostunified-forge-1.20.1-0.9.4.jar": {
+			"Hash": "b04a865b4ffb3c07357435d414205af0101eef62",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/sdaSaQEz/versions/oTclC5Xa/almostunified-forge-1.20.1-0.9.4.jar"
+			]
+		},
+		"mods/amazingtrading-1.20.1-0.1.9-universal.jar": {
+			"Hash": "ff66e0ca4ed93101fae4a8f883bebb9525775a8a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/PPRbie2R/versions/LLPDdXRs/amazingtrading-1.20.1-0.1.9-universal.jar"
+			]
+		},
+		"mods/appleskin-forge-mc1.20.1-2.5.1.jar": {
+			"Hash": "81919356f84eab14258db98924b66c3c38e372b1",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar"
+			]
+		},
+		"mods/architectury-9.2.14-forge.jar": {
+			"Hash": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+			]
+		},
+		"mods/ash_api-forge-3.0.2+1.20.1.jar": {
+			"Hash": "83d898e31472b099301710e7b677556cc94eca7b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Q8xUICr6/versions/mfSxdCmQ/ash_api-forge-3.0.2%2B1.20.1.jar"
+			]
+		},
+		"mods/bellsandwhistles-0.4.3-1.20.x.jar": {
+			"Hash": "7cb1e1dc365c43f08ee7616f1505759e547b11be",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/gJ5afkVv/versions/uvnfNUsp/bellsandwhistles-0.4.3-1.20.x.jar"
+			]
+		},
+		"mods/blahaj-forge+1.20.1-0.6.2.jar": {
+			"Hash": "3e149894b4b139addfa136b935873d61228bbb4a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/faitfqhg/versions/AAMKvXNn/blahaj-forge%2B1.20.1-0.6.2.jar"
+			]
+		},
+		"mods/botarium-forge-1.20.1-2.3.4.jar": {
+			"Hash": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/2u6LRnMa/versions/O7D6FTfW/botarium-forge-1.20.1-2.3.4.jar"
+			]
+		},
+		"mods/citadel-2.6.1-1.20.1.jar": {
+			"Hash": "97ccbfda78ed538669352d868ad6fa6075ec6a99",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/jJfV67b1/versions/a7H8TGhJ/citadel-2.6.1-1.20.1.jar"
+			]
+		},
+		"mods/configured-forge-1.20.1-2.2.3.jar": {
+			"Hash": "065c2d287a52f52fc8d33d780192325ee6f4b6ae",
+			"DownloadLink": null
+		},
+		"mods/copiescats-0.0.1-1.20.1.jar": {
+			"Hash": "4ccbf26609bb5ee30a1d83c8db0f53897a73b875",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/5eeNuTVB/versions/MZSsyQga/copiescats-0.0.1-1.20.1.jar"
+			]
+		},
+		"mods/copycats-2.2.0+mc.1.20.1-forge.jar": {
+			"Hash": "9a97996db8f73c3c4c0604dfd47764476a23366d",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/UT2M39wf/versions/DAn2YIli/copycats-2.2.0%2Bmc.1.20.1-forge.jar"
+			]
+		},
+		"mods/create-1.20.1-0.5.1.j.jar": {
+			"Hash": "fab2ae7fcf685b3875ca20022bfecf0d4fdafbf7",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/LNytGWDc/versions/6R069CcK/create-1.20.1-0.5.1.j.jar"
+			]
+		},
+		"mods/create-deco-additions-1.3.2.jar": {
+			"Hash": "4c342731e62027d66b5aaa8ed3bc70e074e91f19",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/HrsF061q/versions/zXYMiPys/create-deco-additions-1.3.2.jar"
+			]
+		},
+		"mods/create-dyn-light-forge1.20.1+1.0.2.jar": {
+			"Hash": "3c740353448b4bd21e1d0ae1bf919c6fc4ee4855",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/evMQRxqV/versions/A0VugLKf/create-dyn-light-forge1.20.1%2B1.0.2.jar"
+			]
+		},
+		"mods/create-food-1.20.1-1.1.8-forge.jar": {
+			"Hash": "9d54bc65e6e0a48a79854f2b70375fa0e5c5823a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/4HnO3el1/versions/oLRUzVT7/create-food-1.20.1-1.1.8-forge.jar"
+			]
+		},
+		"mods/create-man-of-many-planes-1.0.jar": {
+			"Hash": "e8760f61bfd6fd63c7330347eaa3b336f9d384bd",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/F4Rdk2PX/versions/XUkRA6F4/create-man-of-many-planes-1.0.jar"
+			]
+		},
+		"mods/create-metalwork-1.20.1-1.0.10-forge.jar": {
+			"Hash": "e539ffd24a0fb49f432aff09a6bd0573ed421e28",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/q5i9RTSJ/versions/N7EqzQTC/create-metalwork-1.20.1-1.0.10-forge.jar"
+			]
+		},
+		"mods/create-new-age-forge-1.20.1-1.1.2.jar": {
+			"Hash": "92fcbc49d41a4d1b2038b469154a4c36e3934e36",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/FTeXqI9v/versions/2BEeSV7E/create-new-age-forge-1.20.1-1.1.2.jar"
+			]
+		},
+		"mods/create-renewable-netherite-2.0.0.jar": {
+			"Hash": "5d7ae8a2f1abac755d1a9c9627d17c0eafc93668",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/nGq1sdd2/versions/rDx0fd71/create-renewable-netherite-2.0.0.jar"
+			]
+		},
+		"mods/create-structures-0.1.1-1.20.1-FORGE.jar": {
+			"Hash": "6bd0a029f7ae4e400b55f8355f73e69dc31bd1a8",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/IAnP4np7/versions/XALEBs0a/create-structures-0.1.1-1.20.1-FORGE.jar"
+			]
+		},
+		"mods/create-stuff-additions1.20.1_v2.0.8.jar": {
+			"Hash": "bc2e1eda54e1e26312fb92b79ca1474d65df4c2b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/aq9qUUQG/versions/Fyf059LK/create-stuff-additions1.20.1_v2.0.8.jar"
+			]
+		},
+		"mods/create_aquatic_ambitions-1.20.1-1.1.1.jar": {
+			"Hash": "a7e3163a4dffbf5e317202067732a9575a541c32",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/9SyaPzp7/versions/sJSQHF2V/create_aquatic_ambitions-1.20.1-1.1.1.jar"
+			]
+		},
+		"mods/create_armor_trims-1.20.1-2.0.1.jar": {
+			"Hash": "d47ef027154e5dcaf1ea8bea3fb70e8824c01f60",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Q4F90RHI/versions/C9U99P99/create_armor_trims-1.20.1-2.0.1.jar"
+			]
+		},
+		"mods/create_basic_additions-1.20.1-1.0.2-forge.jar": {
+			"Hash": "7316123a5ff506d760e150b1d703132bdef784e8",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/G2hjjjFv/versions/CHhNRqoa/create_basic_additions-1.20.1-1.0.2-forge.jar"
+			]
+		},
+		"mods/create_ca-2.1 - 1.20.1.jar": {
+			"Hash": "52bbdfab003cb46dfb517d6b6e9ea1313350f03b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/exLPXAoq/versions/fIbBvZcP/create_ca-2.1%20-%201.20.1.jar"
+			]
+		},
+		"mods/create_central_kitchen-1.20.1-for-create-0.5.1.f-1.3.12.jar": {
+			"Hash": "92f89bdf6868c2f2b44e8a7acdc0da4be108ba1b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/btq68HMO/versions/MX3EE060/create_central_kitchen-1.20.1-for-create-0.5.1.f-1.3.12.jar"
+			]
+		},
+		"mods/create_connected-0.9.4-mc1.20.1-all.jar": {
+			"Hash": "e83efc273a3165acffc7a2829bf5fe5650abc37f",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Vg5TIO6d/versions/1o1CPwZD/create_connected-0.9.4-mc1.20.1-all.jar"
+			]
+		},
+		"mods/create_copper_and_zinc-1.6.0-forge-1.20.1.jar": {
+			"Hash": "5f33587b0d1a3afd23274cf55896bd9e530e44b4",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/aqYNR6rI/versions/ddI351pi/create_copper_and_zinc-1.6.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_deep_dark-1.7.0-forge-1.20.1.jar": {
+			"Hash": "cf113bb2f82311f0a519c0766084158f40b0e849",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/knrLSB8n/versions/ZWGTBA7s/create_deep_dark-1.7.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_deepfried-1.20.1-0.1.1.jar": {
+			"Hash": "9f4d5ddeb766e0c46a4fa81f6358679f3b8176bc",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/76TqKW7O/versions/pCGjqzsj/create_deepfried-1.20.1-0.1.1.jar"
+			]
+		},
+		"mods/create_easy_structures-0.1.2-forge-1.20.1.jar": {
+			"Hash": "3f44b1e8c80bcb4a2309f37051e647c024e95f87",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/z69Pxatv/versions/ewAM436R/create_easy_structures-0.1.2-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_enchantment_industry-1.20.1-for-create-0.5.1.f-1.2.9.d.jar": {
+			"Hash": "eec891067ec8c72fdaeb97bece103eed5e10e719",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/JWGBpFUP/versions/JFhYaP3a/create_enchantment_industry-1.20.1-for-create-0.5.1.f-1.2.9.d.jar"
+			]
+		},
+		"mods/create_factory-0.4b-1.20.1.jar": {
+			"Hash": "977b5f5f75f7449bde8f7ab7f1405d55ec225729",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/j6Zt3N7W/versions/aJ3y7MOJ/create_factory-0.4b-1.20.1.jar"
+			]
+		},
+		"mods/create_high_pressure-1.1.0.jar": {
+			"Hash": "1a02f62110e1ad1636cc518fc31a9309a075e811",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Mn8ziD0c/versions/Say8KKfn/create_high_pressure-1.1.0.jar"
+			]
+		},
+		"mods/create_ironworks-3.4.0-forge-1.20.1.jar": {
+			"Hash": "c3fffb73a5c8faabfbd6899bb2233e002768dcb7",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/FZb6dmQf/versions/1APjyG5F/create_ironworks-3.4.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_jetpack-forge-4.3.2.jar": {
+			"Hash": "fb88f2503cb68eaef84068cc1672f021101b0a83",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/UbFnAd4l/versions/o1ol26WC/create_jetpack-forge-4.3.2.jar"
+			]
+		},
+		"mods/create_jetpack_curios-1.2.0-forge-1.20.1.jar": {
+			"Hash": "0aab00450801572cd81fdf3d30221bfc4827a9dc",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/BBhCMftF/versions/MmHHKvju/create_jetpack_curios-1.2.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_ltab_f-2.5.2.jar": {
+			"Hash": "244ed82cbd9a5df53b623be480b2b267bd8ed929",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/fUa6OtBG/versions/1BSy9MCD/create_ltab_f-2.5.2.jar"
+			]
+		},
+		"mods/create_mechanical_extruder-1.20.1-1.6.3.j-55.jar": {
+			"Hash": "72ec782cb24130d0babd3ffc231c314c5642ae19",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/hGAlcCDJ/versions/umyDyLgf/create_mechanical_extruder-1.20.1-1.6.3.j-55.jar"
+			]
+		},
+		"mods/create_mechanical_spawner-1.20.1-0.1.1.j-55.jar": {
+			"Hash": "5f46e61e72f6e37bb0771a27fde7719824625aea",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/T1hmeGi9/versions/EwtEH60Y/create_mechanical_spawner-1.20.1-0.1.1.j-55.jar"
+			]
+		},
+		"mods/create_misc_and_things_ 1.20.1_4.0A.jar": {
+			"Hash": "c5a6e8ec10bca9c349698afade327ecc3fbbdf17",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/uWrs8XlB/versions/c7ob4jVD/create_misc_and_things_%201.20.1_4.0A.jar"
+			]
+		},
+		"mods/create_nuke-1.1.0-forge-1.20.1.jar": {
+			"Hash": "1d7f1da0db4a46572e1ea67314572d98544ce1f1",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/eksacezN/versions/tXyqwdFR/create_nuke-1.1.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_oppenheimered-1.0.5.jar": {
+			"Hash": "64f6342985f5dfc7810f5d717707174eef0a32dd",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/7qOxePw2/versions/WEGRWbrc/create_oppenheimered-1.0.5.jar"
+			]
+		},
+		"mods/create_optical-0.2.1.jar": {
+			"Hash": "8cceefabbfb67d43a1e90e19205d621728e9c2ed",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/kcZ7kwxx/versions/XnK9tZBJ/create_optical-0.2.1.jar"
+			]
+		},
+		"mods/create_oxidized-0.1.1.jar": {
+			"Hash": "d626144a6a9ca87971647995fe942e78bbcea188",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/X9kjRZeX/versions/S1fxKzJu/create_oxidized-0.1.1.jar"
+			]
+		},
+		"mods/create_power_loader-1.5.0-mc1.20.1.jar": {
+			"Hash": "15c83719f60df6108780ea7106436c639a4b9247",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/wPQ6GgFE/versions/qLKpNYzC/create_power_loader-1.5.0-mc1.20.1.jar"
+			]
+		},
+		"mods/create_radar-0.1.56mc1.20.1.jar": {
+			"Hash": "2f4730568407ebcd8b4d23f873d3808fcd1b7190",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/BLu2Yqfq/versions/2wqu0mPh/create_radar-0.1.56mc1.20.1.jar"
+			]
+		},
+		"mods/create_trimmed.jar": {
+			"Hash": "e21797b5af6f3cec0c8f2fd6d3fcf51dca324a2c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/zvaHXgQz/versions/Uwi3mNBj/create_trimmed.jar"
+			]
+		},
+		"mods/create_tweaked_controllers-1.20.1-1.2.4.jar": {
+			"Hash": "a37338e1c64a892b01c418ff72f78e4c07204e38",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/H6bJ8Ju4/versions/UAbUIQOp/create_tweaked_controllers-1.20.1-1.2.4.jar"
+			]
+		},
+		"mods/create_ultimate_factory-1.9.0-forge-1.20.1.jar": {
+			"Hash": "6a6e7fd454058e8ea5c085e90ac34a23a5225504",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/N9QToVpw/versions/1Wj124XI/create_ultimate_factory-1.9.0-forge-1.20.1.jar"
+			]
+		},
+		"mods/create_vibrant_vaults-0.2.0+1.20.1.jar": {
+			"Hash": "8f9bacf3e48b1792cd185048b453c22696312c7a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/hddN8ksR/versions/gXaE3F6E/create_vibrant_vaults-0.2.0%2B1.20.1.jar"
+			]
+		},
+		"mods/createaddition-1.20.1-1.2.5.jar": {
+			"Hash": "956186484bab4eeee5eb0250e5509f1e01ad5094",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/kU1G12Nn/versions/VTTLcYWM/createaddition-1.20.1-1.2.5.jar"
+			]
+		},
+		"mods/createaddoncompatibility-v0.2.2b-1.20.1-(neo)forge.jar": {
+			"Hash": "4106985d94b6167f3488a320e9cfa5028102cd22",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/QgrK9rtJ/versions/NWhAOUY0/createaddoncompatibility-v0.2.2b-1.20.1-%28neo%29forge.jar"
+			]
+		},
+		"mods/createarmoryv0.6.1n.jar": {
+			"Hash": "a87808cb03f05e4759d060190f2d8edb26e16d53",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/MIxwm5GN/versions/pDrZUeDf/createarmoryv0.6.1n.jar"
+			]
+		},
+		"mods/createarmsrace-1.0.0.jar": {
+			"Hash": "8012582fcb110be8fd42a0915158285a9592cebb",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/X3UfPprl/versions/Mg3hSxRC/createarmsrace-1.0.0.jar"
+			]
+		},
+		"mods/createbicbit-1.20.1-0.0.86.jar": {
+			"Hash": "286f290b5b1a7cb5c3fd8f31f1350815b8c7fb5c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/16DuAG4k/versions/Ra5qRaxv/createbicbit-1.20.1-0.0.86.jar"
+			]
+		},
+		"mods/createbigcannons-5.8.2-mc.1.20.1-forge.jar": {
+			"Hash": "9e5418f72c4138c4e6bfc2ca848e64ee61ab5445",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/GWp4jCJj/versions/IRWVKjMW/createbigcannons-5.8.2-mc.1.20.1-forge.jar"
+			]
+		},
+		"mods/createcafe-1.2.4-1.20.1.jar": {
+			"Hash": "d7f48c95833c8d83f2d9f8240819f2e9ee8dc3c0",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/O3hKBfwC/versions/Zj19wiTH/createcafe-1.2.4-1.20.1.jar"
+			]
+		},
+		"mods/createcobblestone-1.4.4-beta-2+forge-1.20.1-91.jar": {
+			"Hash": "4c3b1b00bcedd045c42546fd699808472a8b8073",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/ihpnEd80/versions/cCNm5Qq4/createcobblestone-1.4.4-beta-2%2Bforge-1.20.1-91.jar"
+			]
+		},
+		"mods/createcontraptionterminals-1.20-1.1.0.jar": {
+			"Hash": "177c78cc6eabddb45d631cc54a05683fa16d162e",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/gOPAFzp0/versions/M97nvTmo/createcontraptionterminals-1.20-1.1.0.jar"
+			]
+		},
+		"mods/createdeco-2.0.2-1.20.1-forge.jar": {
+			"Hash": "606650f31ca0a5eb64d4bbb8fbaecf357a3bdb43",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/sMvUb4Rb/versions/lcpO5tBr/createdeco-2.0.2-1.20.1-forge.jar"
+			]
+		},
+		"mods/createdieselgenerators-1.20.1-1.2i.jar": {
+			"Hash": "7f626b7ddd79bd1abf90bf816c67c674ac111e22",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/ZM3tt6p1/versions/R6vueHQB/createdieselgenerators-1.20.1-1.2i.jar"
+			]
+		},
+		"mods/createenchantablemachinery-2.9.10-mc1.20.1-forge.jar": {
+			"Hash": "c0898b2b51d2d2b500afde91c4e0d60bf85cde7c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/eqrvp4NK/versions/Rgkr9o3v/createenchantablemachinery-2.9.10-mc1.20.1-forge.jar"
+			]
+		},
+		"mods/createendertransmission-2.0.7-1.20.1.jar": {
+			"Hash": "d6debdbcf0c43820d6ec0b707e7438439f8a2d40",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/wtW8g4TG/versions/BLfWg0mr/createendertransmission-2.0.7-1.20.1.jar"
+			]
+		},
+		"mods/createframed-1.20.1-1.5.6.jar": {
+			"Hash": "7a07317caa2df39adbc54b77a614707cadbba888",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/15fFZ3f4/versions/XCdY9ew8/createframed-1.20.1-1.5.6.jar"
+			]
+		},
+		"mods/creategoggles-1.20.1-0.5.6-[FORGE].jar": {
+			"Hash": "6106df4b6b49aea23d66e4e2a43906d48de80cc3",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/L1RT5SJc/versions/1odF7ZI7/creategoggles-1.20.1-0.5.6-%5BFORGE%5D.jar"
+			]
+		},
+		"mods/createliquidfuel-2.1.1-1.20.1.jar": {
+			"Hash": "d216cf52735f8e4d3594943139599f6b0b20b8cf",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/sH9tXU9f/versions/SZfHDdfk/createliquidfuel-2.1.1-1.20.1.jar"
+			]
+		},
+		"mods/createmetallurgy-0.0.6-1.20.1.jar": {
+			"Hash": "4a90ef5b7f8b317b49acbe1b334d59fd87a6a7d2",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/Soft45xC/versions/AMSUQLsc/createmetallurgy-0.0.6-1.20.1.jar"
+			]
+		},
+		"mods/createmoredrillheads-2.0.3-1.20.1.jar": {
+			"Hash": "a40fef7fcb4a45c55a478c2d584cb0af53afb3d0",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/9MEmQKkF/versions/ZZqfGGGS/createmoredrillheads-2.0.3-1.20.1.jar"
+			]
+		},
+		"mods/createoreexcavation-1.20-1.5.3.jar": {
+			"Hash": "e803919c383cf27c9fb90843594745d97ceff7ed",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/ResbpANg/versions/eJi1oefO/createoreexcavation-1.20-1.5.3.jar"
+			]
+		},
+		"mods/createsifter-1.20.1-1.8.2.j-55.jar": {
+			"Hash": "ff081d150976f7138c8ab7a272ec48f335546136",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/r018adCw/versions/HRAknR6X/createsifter-1.20.1-1.8.2.j-55.jar"
+			]
+		},
+		"mods/createutilities-0.3.0+1.20.1.jar": {
+			"Hash": "cd53635cf37bd8c72e890abc49d72057b7f82980",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/PRHeWeBs/versions/K5L9tf5R/createutilities-0.3.0%2B1.20.1.jar"
+			]
+		},
+		"mods/curios-forge-5.12.1+1.20.1.jar": {
+			"Hash": "aae5dcf04a670133953839360ad236f0890c0be6",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/vvuO3ImH/versions/aFw6K2Jy/curios-forge-5.12.1%2B1.20.1.jar"
+			]
+		},
+		"mods/design_decor-0.4.0b-1.20.1.jar": {
+			"Hash": "66a40d00191fcfd8d674d200b94427197503c2c8",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/x49wilh8/versions/JtCSM1oV/design_decor-0.4.0b-1.20.1.jar"
+			]
+		},
+		"mods/dynamiclights-v1.8.2-mc1.17x-1.20x-mod.jar": {
+			"Hash": "837fb73517a56161f8f417644c59ffb10f1950ca",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/7YjclEGc/versions/Ely3MqGM/dynamiclights-v1.8.2-mc1.17x-1.20x-mod.jar"
+			]
+		},
+		"mods/dynamicvillage-v0.4-1.20.1.jar": {
+			"Hash": "50286eccc1f5ace423fe3e334f2f33cd73892101",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/YCPmkFAm/versions/IuAUxMSk/dynamicvillage-v0.4-1.20.1.jar"
+			]
+		},
+		"mods/extendedgears-2.1.1-1.20.1-0.5.1.f-forge.jar": {
+			"Hash": "4b75dfe17ebcc3c7e169d9d070cfedfdcf621a16",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/qO4lsa4Y/versions/ujnQ2zz6/extendedgears-2.1.1-1.20.1-0.5.1.f-forge.jar"
+			]
+		},
+		"mods/ferritecore-6.0.1-forge.jar": {
+			"Hash": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+			]
+		},
+		"mods/garnished-2.0.8+1.20.1-neoforged.jar": {
+			"Hash": "79bf567dc59bf3dd409bb2b6652d18cc7b98d5cc",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/6e2SlzR4/versions/iQZLLLMd/garnished-2.0.8%2B1.20.1-neoforged.jar"
+			]
+		},
+		"mods/geckolib-forge-1.20.1-4.7.jar": {
+			"Hash": "451226923e02ac708b8fe59d75a2f9a28cc7e467",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/8BmcQJ2H/versions/LwI6czff/geckolib-forge-1.20.1-4.7.jar"
+			]
+		},
+		"mods/gravestone-forge-1.20.1-1.0.24.jar": {
+			"Hash": "d8f0ab99064ac8c4cf8c613e5f6588b65e4b33f8",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/RYtXKJPr/versions/YuF7RHRe/gravestone-forge-1.20.1-1.0.24.jar"
+			]
+		},
+		"mods/immersive_aircraft-1.2.1+1.20.1-forge.jar": {
+			"Hash": "20d440189d6f86d6f7e7c137e7554f20631e3fdd",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/x3HZvrj6/versions/trwIa4wi/immersive_aircraft-1.2.1%2B1.20.1-forge.jar"
+			]
+		},
+		"mods/interiors-0.5.6+forge-mc1.20.1-build.104.jar": {
+			"Hash": "fe4c41e125f01e64c4ac08a8b201abaea98f1a95",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/r4Knci2k/versions/2wGHT9kO/interiors-0.5.6%2Bforge-mc1.20.1-build.104.jar"
+			]
+		},
+		"mods/jei-1.20.1-forge-15.20.0.106.jar": {
+			"Hash": "77928d15d797663846cba44de8f79e4e4c5fdbb7",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/u6dRKJwZ/versions/WTWP98yg/jei-1.20.1-forge-15.20.0.106.jar"
+			]
+		},
+		"mods/kotlinforforge-4.11.0-all.jar": {
+			"Hash": "1fd8acfd75a2be2dc3cdcc7e816482b2e427d6e5",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/ordsPcFz/versions/hmeyC41q/kotlinforforge-4.11.0-all.jar"
+			]
+		},
+		"mods/lmft-1.0.4+1.20.1-forge.jar": {
+			"Hash": "3c0dc40afb617ca2b5b2bbb4f7e831bd75009753",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/67kVxsaO/versions/XJdD8eB6/lmft-1.0.4%2B1.20.1-forge.jar"
+			]
+		},
+		"mods/man_of_many_planes-0.2.0+1.20.1-forge.jar": {
+			"Hash": "0037367a8af0d55a1b7f4c43dfc94cbdaca281db",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/9qdTHi0q/versions/uZNB5Zrk/man_of_many_planes-0.2.0%2B1.20.1-forge.jar"
+			]
+		},
+		"mods/modernfix-forge-5.20.2+mc1.20.1.jar": {
+			"Hash": "23d49f71d56de4fdb8ec046507a42c48594daadb",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/nmDcB62a/versions/LmgaF8pW/modernfix-forge-5.20.2%2Bmc1.20.1.jar"
+			]
+		},
+		"mods/molten_metals-1.20.1-0.1.4-forge.jar": {
+			"Hash": "d5c042d0a56ec0a4c0e238215cbdf13ef6903f80",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/5ZuwMbpk/versions/qvuTRgSC/molten_metals-1.20.1-0.1.4-forge.jar"
+			]
+		},
+		"mods/molten_vents-1.20.1-2.0.9.jar": {
+			"Hash": "e8940356f4f8f4ad451acd2de361536c1eaed93c",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/uuVy6k1s/versions/kWQo1jiq/molten_vents-1.20.1-2.0.9.jar"
+			]
+		},
+		"mods/moonlight-1.20-2.13.71-forge.jar": {
+			"Hash": "b82dc49ab03290a1724ba80fada67a2cfc623c5a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/twkfQtEc/versions/z4VYWtIk/moonlight-1.20-2.13.71-forge.jar"
+			]
+		},
+		"mods/newagealexscaves-1.20.1-1.0.0.jar": {
+			"Hash": "b1005d83d38ff4fd66658881fb2bd31449f708a9",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/IadZrExy/versions/1AKYiv8B/newagealexscaves-1.20.1-1.0.0.jar"
+			]
+		},
+		"mods/northstar-0.1cb-1.20.1.jar": {
+			"Hash": "114beb508c070f294bf5dd15e3150a2d098e9103",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/XuHYu7cF/versions/VE7xSKd3/northstar-0.1cb-1.20.1.jar"
+			]
+		},
+		"mods/pattern_schematics-1.1.19+forge-1.20.1.jar": {
+			"Hash": "157b76550676ca459d34efe9ffb073afca871393",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/cpqKG67r/versions/wRL4QNz9/pattern_schematics-1.1.19%2Bforge-1.20.1.jar"
+			]
+		},
+		"mods/pridemoths-1.8.5+1.20.1.jar": {
+			"Hash": "858acc4c9576c141f0e693a11ef9b09952af898b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/z4CDikCJ/versions/wVIIZq27/pridemoths-1.8.5%2B1.20.1.jar"
+			]
+		},
+		"mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar": {
+			"Hash": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar"
+			]
+		},
+		"mods/resourcefullib-forge-1.20.1-2.1.29.jar": {
+			"Hash": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar"
+			]
+		},
+		"mods/sophisticatedbackpacks-1.20.1-3.23.6.1210.jar": {
+			"Hash": "0270ecf6705724d1ee7e656e0bc0c2195606bed5",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/TyCTlI4b/versions/85cJVlgH/sophisticatedbackpacks-1.20.1-3.23.6.1210.jar"
+			]
+		},
+		"mods/sophisticatedcore-1.20.1-1.2.20.894.jar": {
+			"Hash": "c0774c6849230f77e88ba394753e2e85506a42ca",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/nmoqTijg/versions/a7dHSEcj/sophisticatedcore-1.20.1-1.2.20.894.jar"
+			]
+		},
+		"mods/tacz-1.20.1-1.1.4-hotfix-all.jar": {
+			"Hash": "2d6680433e2782082a3dd6f2c7cff1e8f5d4c645",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/SzzJttH8/versions/VIAwq0sR/tacz-1.20.1-1.1.4-hotfix-all.jar"
+			]
+		},
+		"mods/tfmg-0.9.3-1.20.1.jar": {
+			"Hash": "8f21a67c0bd6e827e74bd666c7381b21e0f6f547",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/USgVjXsk/versions/X2HJdwy8/tfmg-0.9.3-1.20.1.jar"
+			]
+		},
+		"mods/toms_storage-1.20-1.7.0.jar": {
+			"Hash": "92ae8df283ab361e0a4fd0c9c535c1f68ba3e71b",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/XZNI4Cpy/versions/UjCLHkAa/toms_storage-1.20-1.7.0.jar"
+			]
+		},
+		"mods/trading_floor-1.1.7+forge-1.20.1.jar": {
+			"Hash": "92d2c885841082c1f051924367e0a57752d505e4",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/WROfLLvn/versions/q8WEplml/trading_floor-1.1.7%2Bforge-1.20.1.jar"
+			]
+		},
+		"mods/vintageimprovements-1.20.1-0.2.0.3.jar": {
+			"Hash": "7a0f9807a148ae1a433149ef88c5c6dd4ed93d5a",
+			"DownloadLink": [
+				"https://cdn.modrinth.com/data/S27aYArf/versions/a7TBDYtd/vintageimprovements-1.20.1-0.2.0.3.jar"
+			]
+		}
+	},
+	"dependencies": {
+		"minecraft": "1.20.1",
+		"fabric-loader": "",
+		"quilt-loader": "",
+		"forge": ""
+	}
+}
